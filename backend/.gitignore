@@ -1,0 +1,15 @@
+# Backend — Meeting Notes Agent
+# See /docs for full project documentation
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Audio/recordings
+recordings/
+*.wav
+*.mp3
